@@ -1,6 +1,6 @@
 cask "elgo" do
-  version "0.6.0"
-  sha256 "18fa0985ef61ae01db4fb4e2cc2463322048ae42aed241156d1fdf77b664f3fe"
+  version "0.7.0"
+  sha256 "eb35015733fd6232f54c5697a099f1cd27e3ee055d118d6ce53255530fdd1f47"
 
   url "https://github.com/sanftwahre/electrogoose/releases/download/v#{version}/elgo-#{version}-macos-arm64.dmg"
   name "Elgo"
